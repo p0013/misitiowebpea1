@@ -1,0 +1,100 @@
+*{
+   margin:0;
+   padding:0;
+   --color1:red;
+   --color2:blue;
+   --color3: green;
+   --color4:black; 
+   background-image: url(img/fondo.jpg);  
+}
+
+#contenedor{
+    width: 90%;
+    margin:25px auto;
+}
+#logo{
+    height: 150px;
+    border-radius: 60%;
+}
+#cabecera{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin:20px;
+    padding:20px;
+}
+#cabecera h1{
+    color: rgb(91, 184, 220);
+}
+#parrafo1{
+padding: 10px;
+margin: 10px;
+}
+#contenido{
+ display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin:10px;
+    padding:10px;
+   border:2px solid black;
+}
+.cuadros img{
+    width: 40%;
+    display:block;
+    margin:auto;
+
+}
+.cuadros{
+    text-align: center;
+    flex-basis: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    border:2px solid grey; 
+
+}
+#titulo{
+    background-color: var(--color1);
+    color: white;
+}
+#titulo2{
+    background-color:color red;
+    color: white;
+}
+#titulo3{
+    background-color: green;
+    color: white;
+}
+#contenido2{
+     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin:10px;
+    padding:10px;
+   border:2px solid black;
+}
+.cuadro{
+    text-align: center;
+    flex-basis: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid grey; 
+}
+#cap1{
+    background-color: red;
+    color: white;
+}
+#cap2{
+    background-color: blue;
+    color: white;
+}
+#cap3{
+    background-color: green;
+    color: white;
+}
+#pie img{
+  text-align: center;
+    border:3px solid var(--color2);
+    margin:auto;
+    display: block;
+   width: 50%;
+}
